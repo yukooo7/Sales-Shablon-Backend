@@ -24,9 +24,9 @@ services:
   db:
     image: postgres:15
     environment:
-      POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: postgres
-      POSTGRES_DB: app_db
+      POSTGRES_USER: yuko4a
+      POSTGRES_PASSWORD: 1121314151
+      POSTGRES_DB: shablon
     ports:
       - "5432:5432"
     volumes:
